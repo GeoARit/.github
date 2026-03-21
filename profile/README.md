@@ -54,7 +54,7 @@ flowchart TD
 
 ## 💠 What GeoAR.it® Is
 
-GeoAR.it® is the foundation layer of the MetARverse, where:
+GeoAR.it® is the foundation layer of the MetARverse®, where:
 - places carry meaning,
 - memory can anchor to location,
 - AI can reason from context,
